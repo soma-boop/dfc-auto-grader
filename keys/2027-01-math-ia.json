@@ -1,0 +1,445 @@
+{
+  "schema": 1,
+  "exam": "2027-01-math-ia",
+  "sheet": "Rev6",
+  "groups": [
+    {
+      "q": 1,
+      "labels": "アイ",
+      "answer": [
+        "1",
+        "7"
+      ],
+      "points": 2
+    },
+    {
+      "q": 1,
+      "labels": "ウ",
+      "answer": [
+        "1"
+      ],
+      "points": 2
+    },
+    {
+      "q": 1,
+      "labels": "エオ",
+      "answer": [
+        "7",
+        "2"
+      ],
+      "points": 2
+    },
+    {
+      "q": 1,
+      "labels": "カ",
+      "answer": [
+        "2"
+      ],
+      "points": 2
+    },
+    {
+      "q": 1,
+      "labels": "キ",
+      "answer": [
+        "4"
+      ],
+      "points": 1
+    },
+    {
+      "q": 1,
+      "labels": "ク",
+      "answer": [
+        "3"
+      ],
+      "points": 1
+    },
+    {
+      "q": 1,
+      "labels": "ケ",
+      "answer": [
+        "5"
+      ],
+      "points": 2
+    },
+    {
+      "q": 1,
+      "labels": "コ",
+      "answer": [
+        "8"
+      ],
+      "points": 2
+    },
+    {
+      "q": 1,
+      "labels": "サシ",
+      "answer": [
+        "8",
+        "2"
+      ],
+      "points": 3
+    },
+    {
+      "q": 1,
+      "labels": "スセ",
+      "answer": [
+        "4",
+        "8"
+      ],
+      "points": 2
+    },
+    {
+      "q": 1,
+      "labels": "ソ",
+      "answer": [
+        "3"
+      ],
+      "points": 2
+    },
+    {
+      "q": 1,
+      "labels": "タチツ",
+      "answer": [
+        "2",
+        "4",
+        "2"
+      ],
+      "points": 3
+    },
+    {
+      "q": 1,
+      "labels": "テトナニ",
+      "answer": [
+        "4",
+        "8",
+        "7",
+        "2"
+      ],
+      "points": 3
+    },
+    {
+      "q": 1,
+      "labels": "ヌネノハ",
+      "answer": [
+        "5",
+        "1",
+        "5",
+        "5"
+      ],
+      "points": 3
+    },
+    {
+      "q": 2,
+      "labels": "ア",
+      "answer": [
+        "3"
+      ],
+      "points": 2
+    },
+    {
+      "q": 2,
+      "labels": "イ",
+      "answer": [
+        "1"
+      ],
+      "points": 2
+    },
+    {
+      "q": 2,
+      "labels": "ウエオ",
+      "answer": [
+        "1",
+        "7",
+        "4"
+      ],
+      "points": 2
+    },
+    {
+      "q": 2,
+      "labels": "カキク",
+      "answer": [
+        "6",
+        "0",
+        "0"
+      ],
+      "points": 2
+    },
+    {
+      "q": 2,
+      "labels": "ケ",
+      "answer": [
+        "3"
+      ],
+      "points": 1
+    },
+    {
+      "q": 2,
+      "labels": "コサシスセ",
+      "answer": [
+        "2",
+        "3",
+        "1",
+        "0",
+        "0"
+      ],
+      "points": 2
+    },
+    {
+      "q": 2,
+      "labels": "ソタ",
+      "answer": [
+        "7",
+        "5"
+      ],
+      "points": 2
+    },
+    {
+      "q": 2,
+      "labels": "チ",
+      "answer": [
+        "3"
+      ],
+      "points": 2
+    },
+    {
+      "q": 2,
+      "labels": "ツ",
+      "answer": [
+        "2"
+      ],
+      "points": 2
+    },
+    {
+      "q": 2,
+      "labels": "テ",
+      "answer": [
+        "2"
+      ],
+      "points": 2
+    },
+    {
+      "q": 2,
+      "labels": "ト",
+      "answer": [
+        "3"
+      ],
+      "points": 1
+    },
+    {
+      "q": 2,
+      "labels": "ナ",
+      "answer": [
+        "5"
+      ],
+      "points": 2
+    },
+    {
+      "q": 2,
+      "labels": "ニ",
+      "answer": [
+        "2"
+      ],
+      "points": 2
+    },
+    {
+      "q": 2,
+      "labels": "ヌ",
+      "answer": [
+        "4"
+      ],
+      "points": 3
+    },
+    {
+      "q": 2,
+      "labels": "ネノハ",
+      "answer": [
+        "1",
+        "1",
+        "3"
+      ],
+      "points": 3
+    },
+    {
+      "q": 3,
+      "labels": "ア",
+      "answer": [
+        "0"
+      ],
+      "points": 2
+    },
+    {
+      "q": 3,
+      "labels": "イ",
+      "answer": [
+        "2"
+      ],
+      "points": 2
+    },
+    {
+      "q": 3,
+      "labels": "ウ",
+      "answer": [
+        "2"
+      ],
+      "points": 2
+    },
+    {
+      "q": 3,
+      "labels": "エ",
+      "answer": [
+        "7"
+      ],
+      "points": 2
+    },
+    {
+      "q": 3,
+      "labels": "オ",
+      "answer": [
+        "7"
+      ],
+      "points": 1
+    },
+    {
+      "q": 3,
+      "labels": "カ",
+      "answer": [
+        "1"
+      ],
+      "points": 2
+    },
+    {
+      "q": 3,
+      "labels": "キ",
+      "answer": [
+        "4"
+      ],
+      "points": 2
+    },
+    {
+      "q": 3,
+      "labels": "クケ",
+      "answer": [
+        "6",
+        "5"
+      ],
+      "points": 2
+    },
+    {
+      "q": 3,
+      "labels": "コ",
+      "answer": [
+        "4"
+      ],
+      "points": 2
+    },
+    {
+      "q": 3,
+      "labels": "サシ",
+      "answer": [
+        "1",
+        "4"
+      ],
+      "points": 1
+    },
+    {
+      "q": 3,
+      "labels": "ス",
+      "answer": [
+        "1"
+      ],
+      "points": 2
+    },
+    {
+      "q": 4,
+      "labels": "アイ",
+      "answer": [
+        "2",
+        "5"
+      ],
+      "points": 2
+    },
+    {
+      "q": 4,
+      "labels": "ウエ",
+      "answer": [
+        "3",
+        "4"
+      ],
+      "points": 2
+    },
+    {
+      "q": 4,
+      "labels": "オカ",
+      "answer": [
+        "3",
+        "8"
+      ],
+      "points": 2
+    },
+    {
+      "q": 4,
+      "labels": "キクケ",
+      "answer": [
+        "5",
+        "1",
+        "2"
+      ],
+      "points": 2
+    },
+    {
+      "q": 4,
+      "labels": "コ",
+      "answer": [
+        "2"
+      ],
+      "points": 2
+    },
+    {
+      "q": 4,
+      "labels": "サシスセソ",
+      "answer": [
+        "4",
+        "1",
+        "1",
+        "0",
+        "0"
+      ],
+      "points": 3
+    },
+    {
+      "q": 4,
+      "labels": "タ",
+      "answer": [
+        "6"
+      ],
+      "points": 2
+    },
+    {
+      "q": 4,
+      "labels": "チ",
+      "answer": [
+        "3"
+      ],
+      "points": 1
+    },
+    {
+      "q": 4,
+      "labels": "ツ",
+      "answer": [
+        "5"
+      ],
+      "points": 1
+    },
+    {
+      "q": 4,
+      "labels": "テトナニヌ",
+      "answer": [
+        "6",
+        "1",
+        "3",
+        "4",
+        "7"
+      ],
+      "points": 3
+    }
+  ]
+}
